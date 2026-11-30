@@ -1,9 +1,7 @@
 package org.example;
 
 /**
- * Tarea 4: copia de la clase Calculator con todos los metodos estaticos.
- *
- * @author Hugo
+ * @author cepv
  * @created 11/3/2026
  */
 public class Calculator2 {
@@ -13,20 +11,20 @@ public class Calculator2 {
      * On the other hand, a final variable can only
      * be initialized once.
      * "static"
-     * Static variables belong to the class, not to the objects.
+     * Static variables are object specific.
      * The variable "PI" should not depend on
      * any specific object, and in the memory should
      * only exist one copy.
+     *
      */
     public static final float PI = 3.14f;
 
-    // variable de objeto (NO estatica): cada objeto tiene la suya
     int size = 23;
 
     public static void doNothing(){}
 
     public static int sum(int num1, int num2){
-        //size++;  -> error: un metodo estatico no puede usar una variable de objeto
+       //size++;
         return num1 + num2;
     }
     public static double sum(double num1, double num2){
